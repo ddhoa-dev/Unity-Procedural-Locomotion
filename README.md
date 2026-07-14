@@ -40,6 +40,3 @@ Instead of relying on external packages like Animation Rigging which often suffe
 
 * **Execution Order Matters:** A major learning from this project was identifying why Third-Party IK solutions often cause feet to clip through the floor. Adjusting the character's root position in `LateUpdate` pushes already-solved IK targets underground. Utilizing `OnAnimatorIK` solves this natively.
 * **Math vs. Art:** Humanoid movement is highly expressive and requires Data-Driven animation (Mocap) blended with IK for realism. Conversely, insect movement is mechanical and highly terrain-dependent, making Pure Procedural Kinematics the vastly superior choice.
-
----
-*Created as part of the Bug Simulator Locomotion R&D phase.*
