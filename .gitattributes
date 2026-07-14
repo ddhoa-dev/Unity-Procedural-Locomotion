@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
+# Cấu hình chuẩn cho Unity (thường có sẵn)
 * text=auto
+
+# Bắt GitHub bỏ qua các thư mục Plugins hoặc WebGL khi thống kê ngôn ngữ
+Assets/Plugins/* linguist-vendored
+*.js linguist-detectable=false
+*.m linguist-detectable=false
+
